@@ -3,18 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tourm | Home</title>
-</head>
+    <title>Tourmaline Rolfe | Home</title>
+<link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+ <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+ </head>
 <body>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="works.html">Works</a>
-        <a href="contact.html">Contact</a>
-    </nav><a href="resume.pdf" download>Download Sample Résumé</a>
 
-    <h1>Welcome to My Portfolio</h1>
-    <p>My name is Tourm. I am studying UX/UI design at BCIT.</p>
-    <p>Explore my website to learn about me and my creative work.</p>
+    <header class="header">
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="works.html">Works</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Welcome to My Portfolio</h1>
+                <p>I'm Tourmaline Rolfe, a UX/UI design student at BCIT.</p>
+                <p>Creating thoughtful and intuitive digital experiences.</p>
+                <a href="resume.pdf" download>Download Résumé</a>
+            </div>
+            <img class="hero-image" src="images/headshot.jpg" alt="Professional headshot">
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio">
+            <h2>Selected Works</h2>
+
+            <div class="project-container">
+
+                <article class="project-card">
+                    <img src="images/popin.jpg" alt="Popin app concept">
+                    <h3>Popin</h3>
+                    <p>Mobile App Design</p>
+                </article>
+
+                <article class="project-card">
+                    <img src="images/Hidden Gems.jpg" alt="Hidden Gems app concept">
+                    <h3>Hidden Gems</h3>
+                    <p>Website Design</p>
+                </article>
+
+                <article class="project-card">
+                    <img src="images/aqua-bloom.jpg" alt="Aqua Bloom charity website concept">
+                    <h3>Aqua Bloom</h3>
+                    <p>Charity Website Design</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about">
+            <h2>About Me</h2>
+            <p>I am a UX/UI design student interested in
+            visual design, usability and creating meaningful
+            digital experiences.</p>
+            <a href="about.html">Learn More</a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Tourmaline Rolfe</p>
+        <a href="contact.html">Contact Me</a>
+    </footer>
+
 </body>
+
 </html>
